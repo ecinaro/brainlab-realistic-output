@@ -13,7 +13,7 @@ Dört sütun üzerinde çalışır:
 | **Detay** | Kişisel insan detayı (ten, saç, el, kıyafet aşınması, mikro ifade), nesne detayı, dolu ortam. "Çarpı iki detay" kuralı. |
 | **Işık** | Tek ana kaynak, saat, hava, yön, bounce. Işık hep bir yerden gelir ve bir şeye çarpar. |
 | **Kamera** | Varsayılan son model iPhone (şu an iPhone 17 Pro, ana 24mm). Bankada Android, kompakt dijital, tek kullanımlık, 35mm film, instax, aynasız, eylem kamerası, bodycam, CCTV, dron, webcam, dashcam (hepsi tek kare olarak). |
-| **Kusur** (opsiyonel ek) | `brainlab-gercekci-kusurlar` alt-skill'i: cihaz, lens ve insan kusurları (focus hunting, flare, el titremesi vb.). |
+| **Kusur** (opsiyonel ek) | `brainlab-gercekci-kusurlar` alt-skill'i: cihaz, lens ve insan kusurları (flare, HDR halo, kayık kadraj, ön plan engeli vb.). |
 
 İlk üçü ana skill'dir. Kusur, üstüne istenirse eklenen bir katmandır.
 
@@ -56,8 +56,8 @@ veya doğal dilde: "gerçekçi prompt yaz", "iPhone ile çekilmiş gibi", "candi
 ```
 SHOT BRIEF          (Türkçe, 3-4 satır)
 DETAY ENVANTERİ     (İnsan / Nesne / Ortam, prompt'a girenler kalın)
-PROMPT              (İngilizce, tek blok, image için 60-90 kelime)
-KUSUR TEKLİFİ       (tek satır)
+PROMPT              (İngilizce, tek blok, 60-110 kelime)
+KUSUR TEKLİFİ       (3 paket önerisi, zorlama yok)
 ```
 
 Prompt formülü:

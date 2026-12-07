@@ -118,4 +118,4 @@ Prompt'u bitirmeden önce 10 soru:
 
 ## Yasak ifadeler
 
-"flawless", "perfect", "airbrushed", "glossy skin", "ultra realistic", "8k", "masterpiece", "photorealistic", "hyper detailed", "cinematic lighting", "dramatic lighting", "beautiful", "stunning", neon. Bunların yerine somut somut yaz.
+"flawless", "perfect", "airbrushed", "glossy skin", "ultra realistic", "8k", "masterpiece", "photorealistic", "hyper detailed", "cinematic lighting", "dramatic lighting", "beautiful", "stunning", neon. Bunların yerine somut olanı yaz.

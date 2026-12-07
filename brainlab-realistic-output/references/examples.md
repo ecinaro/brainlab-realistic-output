@@ -49,25 +49,25 @@ Candid iPhone photo from the passenger seat at night, wide camera at hip height,
 **Girdi:** "Meydanda keman çalan sokak sanatçısı, uzaktan çekilmiş."
 
 **SHOT BRIEF**
-Kamera: iPhone 5x tele, meydanın karşısından, göğüs hizası. Işık: alçak kış güneşi sağdan, direğin arkasında. Detay: eldivende yama, kemanda reçine tozu, açık kemanlıkta bozuk paralar.
+Kamera: iPhone 17 Pro 4x tele, meydanın karşısından, göğüs hizası. Işık: alçak kış güneşi sağdan, direğin arkasında. Detay: eldivende yama, kemanda reçine tozu, açık kemanlıkta bozuk paralar.
 
 **PROMPT (temiz)**
 ```
-Candid handheld iPhone photo, 5x telephoto 120mm equivalent, from across a plaza, a street violinist in a worn wool coat mid-bow, rosin dust on the strings, fingerless gloves with a darned thumb, open instrument case with scattered coins and a thermos, pigeons on the cobbles, a tram stop pole behind him. Low winter sun from camera-right behind a lamppost, cold shadow side filled by pale stone bounce, visible breath, 4:5
+Candid handheld iPhone photo, 4x telephoto 100mm equivalent, from across a plaza, a street violinist in a worn wool coat mid-bow, rosin dust on the strings, fingerless gloves with a darned thumb, open instrument case with scattered coins and a thermos, pigeons on the cobbles, a tram stop pole behind him. Low winter sun from camera-right behind a lamppost, cold shadow side filled by pale stone bounce, visible breath, 4:5
 ```
 
 **KUSUR KATMANI (kullanıcı onayladı)**
 
 Kusur skill'inin akışı çalıştı. Fotoğraf modunda geçerli olanlar onaylandı:
-1. A7 imperfect framing, moderate: sanatçı ortada değil.
-2. E2 foreground occlusion, subtle: bir yabancının omzu sol kenarı kapatıyor.
-3. B5 odak kayması, subtle: odak yay elinde, yüz hafif yumuşak.
-4. C4 flare, subtle: güneşin karşısında soluk yeşil orb.
-5. D6 highlight clipping, moderate: gökyüzü beyaza patlıyor.
+1. PE1 kayık kadraj, moderate: sanatçı ortada değil.
+2. PE10 ön plan engeli, subtle: bir yabancının omzu sol kenarı kapatıyor.
+3. PC2 ön plan odak çalıyor (yay eli), subtle: yüz hafif yumuşak.
+4. PA1 flare orb, subtle: güneşin karşısında soluk yeşil orb.
+5. PB6 highlight clipping, moderate: gökyüzü beyaza patlıyor.
 
 **PROMPT (kusurlu)**
 ```
-Candid handheld iPhone photo, 5x telephoto 120mm equivalent, from across a plaza, a street violinist in a worn wool coat mid-bow, rosin dust on the strings, fingerless gloves with a darned thumb, open instrument case with scattered coins and a thermos, pigeons on the cobbles, a tram stop pole behind him. Low winter sun from camera-right behind a lamppost, cold shadow side filled by pale stone bounce, visible breath. Slightly off-center framing with a stranger's shoulder partly covering the left edge, focus resting a touch on the bow hand with the face slightly soft, a faint green flare orb opposite the sun, the pale sky clipping to white, 4:5
+Candid handheld iPhone photo, 4x telephoto 100mm equivalent, from across a plaza, a street violinist in a worn wool coat mid-bow, rosin dust on the strings, fingerless gloves with a darned thumb, open instrument case with scattered coins and a thermos, pigeons on the cobbles, a tram stop pole behind him. Low winter sun from camera-right behind a lamppost, cold shadow side filled by pale stone bounce, visible breath. Slightly off-center framing with a stranger's shoulder partly covering the left edge, focus resting a touch on the bow hand with the face slightly soft, a faint green flare orb opposite the sun, the pale sky clipping to white, 4:5
 ```
 
 ---
